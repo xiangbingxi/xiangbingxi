@@ -1,43 +1,65 @@
-<h1 align="center">Hi, I'm Bingxi Xiang 👋</h1>
+# 👋 你好，我是 xiangbingxi
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=950&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=I+build+small+tools.;I+make+films.;I+photograph+the+world+around+me." alt="I build small tools, make films, and photograph the world around me." width="520" />
+<!-- 1. 动态自适应 Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0d1117&secondaryColor=1f2937&height=200&section=header&text=Welcome%20to%20my%20Space&fontSize=40&fontColor=ffffff&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=f6f8fa&secondaryColor=e1e4e8&height=200&section=header&text=Welcome%20to%20my%20Space&fontSize=40&fontColor=24292e&animation=fadeIn">
+  <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Welcome%20to%20my%20Space&fontSize=40&animation=fadeIn" width="100%">
+</picture>
+
+---
+
+## 🚀 关于我 (About Me)
+
+- 🎓 **跨界探索**：数字媒体技术专业出身，目前正向戏剧与影视（广播电视方向）领域深造进阶。
+- 💻 **全栈实践**：擅长将技术落地，例如曾使用 Node.js、Express 和 MySQL 独立开发了涵盖前后端的摄影分享微信小程序「集影镜」。
+- 🎬 **视觉与审美**：不仅敲代码，也热爱镜头语言。重度依赖 After Effects（尤其钟爱钻研各种丝滑的转场特效）与 Figma，日常通过镜头记录生活。
+- ⚙️ **硬核折腾**：热衷于构建自己的数字基础设施，日常折腾 Docker、Home Assistant 以及 Feiniu OS 等自建服务与智能家居生态。
+- ✈️ **在路上**：常旅客与飞行轨迹爱好者，乐于在探索世界的旅途中寻找创作灵感。
+
+---
+
+## 🛠️ 技能与创意武器库 (Skills & Arsenal)
+
+### 💻 开发与数据库 (Development)
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/WeChat-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat" />
 </p>
 
-<p align="center">
-  <a href="mailto:contact@xiangbingxi.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-2F81F7?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Bingxi" /></a>
-  <a href="https://github.com/xiangbingxi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse my repositories" /></a>
-  <img src="https://komarev.com/ghpvc/?username=xiangbingxi&amp;label=Profile%20views&amp;color=2F81F7&amp;style=flat-square" alt="Profile views" />
+### 🎨 视听后期与设计 (Design & Post-Production)
+<p align="left">
+  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="AE" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Fujifilm-X--T2-000000?style=for-the-badge&logo=fujifilm&logoColor=white" alt="Fujifilm" />
+</p>
+
+### 🧰 服务器与自托管 (Server & Self-Hosted)
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Home%20Assistant-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white" alt="HA" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 ---
 
-## 👋 About Me
+## 📬 保持联系 (Connect)
 
-I come from a digital media technology background and work across software, filmmaking, and photography. I like building tools around things I already do, from plotting a flight I've taken to sharing a set of photographs.
-
-## 🎯 What I'm Exploring
-
-- **Film and television:** Studying visual storytelling and experimenting with how editing and motion design change the feel of a scene.
-- **Self-hosting:** Running services on Docker and Linux, tinkering with Home Assistant, and exploring Feiniu OS.
-- **Photography and travel:** Documenting everyday scenes and turning flight logs into routes I can revisit on a map.
-
-## 🚀 Selected Work
-
-| Project | What it does |
-| :--- | :--- |
-| [**FR24ToGPX**](https://github.com/xiangbingxi/fr24togpx2) | A native macOS app that converts Flightradar24 exports to GPX and KML. Built with Swift; all conversion happens locally. |
-| **Ji Ying Jing** | A WeChat Mini Program for sharing photographs. I built the frontend and backend with JavaScript, Node.js, Express, and MySQL. |
-| [**To Our Dear Freshmen**](https://www.xinpianchang.com/a12262897) | A campus narrative short about starting university. I worked on cinematography and editing. |
-
-## 🧰 Tools I Use
-
-| Area | Tools |
-| :--- | :--- |
-| **Development** | JavaScript · Node.js · Express · MySQL · Swift · WeChat Mini Programs |
-| **Film, Design & Photography** | Final Cut Pro · After Effects · Figma · Fujifilm X-T2 |
-| **Self-Hosting** | Docker · Linux · Home Assistant · Feiniu OS |
+<p align="left">
+  <a href="mailto:contact@xiangbingxi.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-<p align="center"><i>Technology is the medium, art is the message.</i></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=xiangbingxi&style=for-the-badge&label=PROFILE+VIEWS&color=007ACC" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <i>"Technology is the medium, art is the message." 🎬💻</i>
+</p>

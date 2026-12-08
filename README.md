@@ -8,6 +8,8 @@
 
 I come from a digital media technology background. I make films, take photographs, and build small tools around things I already do, from mapping a flight to making my home setup a little more useful.
 
+![Profile views](https://komarev.com/ghpvc/?username=xiangbingxi&style=flat-square&label=Profile+views&color=aa262d)
+
 ## Selected Work
 
 ### 01 · [FR24ToGPX](https://github.com/xiangbingxi/fr24togpx2)
